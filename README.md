@@ -91,6 +91,11 @@ python train.py --exp_name Geser_0.2 --data_dir /path/to/your/dataset_dir/ --dat
 
 > \* Indicates our reproduction, training on the Geser dataset.
 
+### Retrieval results on Geser dataset.
+<p align="center">
+    <img src="figs/retrieval_result.jpg" alt="overview" width="800" />
+</p>
+
 ### Ablation study on PHOC for Kanjur dataset across four folds.
 <p align="center">
     <img src="figs/multi-w-wo-phoc.jpg" alt="overview" width="800" />
