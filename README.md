@@ -11,7 +11,7 @@ Word spotting is a fundamental task in Historical Document Image Retrieval (HDIR
 
 ## 🤖 Architecture
 
-<p align="center">
+<p align="left">
     <img src="figs/model.jpg" alt="overview" width="800" />
 </p>
 
